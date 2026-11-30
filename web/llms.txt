@@ -1,6 +1,6 @@
 # Mire elég?
 
-> Magyarországi fizetések foglalkozásonként: 461 foglalkozás (FEOR-08) bruttó átlagkeresete a KSH 2025. évi adataiból, számított nettóval (2026. évi szabályok), korcsoportos bontással, inflációval korrigált idősorral 2019 óta, lakásvásárlási összevetéssel és a harmadik országbeli munkavállalók 80 százalékos bérküszöbével. Az adatok hetente, maguktól frissülnek. Utolsó ellenőrzés: 2026-11-23.
+> Magyarországi fizetések foglalkozásonként: 461 foglalkozás (FEOR-08) bruttó átlagkeresete a KSH 2025. évi adataiból, számított nettóval (2026. évi szabályok), korcsoportos bontással, inflációval korrigált idősorral 2019 óta, lakásvásárlási összevetéssel és a harmadik országbeli munkavállalók 80 százalékos bérküszöbével. Az adatok hetente, maguktól frissülnek. Utolsó ellenőrzés: 2026-11-30.
 
 ## Fő oldalak
 - [Minden foglalkozás](https://mire-eleg.pages.dev/foglalkozasok/): bruttó és nettó átlagkereset FEOR-főcsoportonként
@@ -9,9 +9,9 @@
 - [Megfizethetőségi térkép](https://mire-eleg.pages.dev/terkep/): hol hány év alatt jön ki egy lakás egy adott bérből
 - [Nyertesek és vesztesek](https://mire-eleg.pages.dev/nyertesek-vesztesek/): minden szakma reálbér-változása 2019 óta
 - [Bruttó–nettó kalkulátor](https://mire-eleg.pages.dev/brutto-netto-kalkulator/): szja 15%, tb-járulék 18,5%, 25 év alattiak kedvezménye (havi 715 765 Ft-ig), anyák szja-mentessége, családi kedvezmény
-- [Mire elég?](https://mire-eleg.pages.dev/mire-eleg/): hány év alatt jön ki egy lakás a nettó bérből, 1608 település áraival
+- [Mire elég?](https://mire-eleg.pages.dev/mire-eleg/): hány év alatt jön ki egy lakás a nettó bérből, 2040 település áraival
 - [Bérküszöb-kereső](https://mire-eleg.pages.dev/berkuszob-kereso/): harmadik országbeli munkavállaló alapbérének meg kell haladnia a FEOR-kód szerinti országos bruttó átlagkereset 80%-át (445/2013. (XI. 28.) Korm. rendelet 6. § (3), 20. § (6))
-- [Települések és megyék](https://mire-eleg.pages.dev/telepulesek/): nettó átlagkereset lakóhely szerint 1584 településre, lakásárral
+- [Települések és megyék](https://mire-eleg.pages.dev/telepulesek/): nettó átlagkereset lakóhely szerint 1998 településre, lakásárral
 - [Minimálbér](https://mire-eleg.pages.dev/minimalber/): 2026: 322 800 Ft, garantált bérminimum 373 200 Ft
 - [Bérbarométer](https://mire-eleg.pages.dev/berbarometer/): havi országos átlag és medián, RSS: https://mire-eleg.pages.dev/rss.xml
 - [Bértranszparencia](https://mire-eleg.pages.dev/bertranszparencia/): bérsáv-javaslat álláshirdetéshez
